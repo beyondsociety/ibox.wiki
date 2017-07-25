@@ -1,4 +1,4 @@
-## **Setting up Vagrant**
+## **How to Set up a Vagrant host**
 
 * Download Vagrant and Virtualbox. 
 * Clone or download the Ibox repository. 
