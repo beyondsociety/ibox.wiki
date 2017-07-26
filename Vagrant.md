@@ -1,8 +1,8 @@
 ## **How to Set up a Vagrant host**
 
-* In order to use Vagrant, you must first download and install it. You can download it from [https://www.vagrantup.com/downloads.html](https://www.vagrantup.com/downloads.html). Find the version of Vagrant for your Operating System and download it to your system. Install Vagrant where ever you like and then open either a bash terminal or command prompt and type **_vagrant -v_** to see if it is installed correctly. If it works, it should show you the version of Vagrant and options to run it.
+* In order to use Vagrant, you must first download and install it. You can download it from [Vagrant/Downloads](https://www.vagrantup.com/downloads.html). Find the version of Vagrant for your Operating System and download it to your system. Install Vagrant where ever you like and then open either a bash terminal or command prompt and type **_vagrant -v_** to see if it is installed correctly. If it works, it should show you the version of Vagrant and options to run it.
 
-* Vagrant boxes require a provider (VM) to run, the easiest to use is Virtualbox but Vagrant supports other providers like Vmware, Parallels, etc. Goto [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads) and download the newest version of Virtualbox for your Operating System. 
+* Vagrant boxes require a provider (VM) to run, the easiest to use is Virtualbox but Vagrant supports other providers like Vmware, Parallels, etc. Goto [Virtualbox/Downloads](https://www.virtualbox.org/wiki/Downloads) and download the newest version of Virtualbox for your Operating System. 
 * Once downloaded, install Virtualbox where ever you like. Normally if we were creating a normal VM, you would also need to download the VirtualBox Extension Pack but since its required for the Vagrant Virtualbox box, we dont need to download it by itself.
 
 * Once both Vagrant and Virtualbox are installed and working, we need to either clone the ibox-tools repository or download it. 
