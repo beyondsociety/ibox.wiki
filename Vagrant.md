@@ -6,6 +6,7 @@
 * Once both Vagrant and Virtualbox are installed and working, we need to either clone the ibox-tools repository or download it. Once downloaded, open either a bash terminal on Linux or command prompt on Windows.
 * Change directories to `ibox-tools/vagrant/` and type `vagrant up --provision`. This will setup a Ubuntu live image and then build a cross-compiler for Ibox. This will take a few minutes, so now is the time to either get a drink or get up and stretch. 
 * Once vagrant is done building the cross-compiler, type `vagrant ssh`. After typing vagrant ssh, this will put you into a Linux environment where we can now build Ibox. 
+* The last thing we need to do is to see if our cross-compiler works. In order to do this, we just need to type `i686-elf-gcc -v` and `i686-elf-ld -v`in a bash terminal. At first you will probably get an error about not finding the compiler and linker. All you have to do is type `export PATH="$PREFIX/bin:$PATH"`in the terminal. If you want to make it permanent, just add this to your ~./bash_profile and your good to go. **PREFIX** is where we installed the cross-compiler to, in other words **/usr/local/cross**.
 
 **See [Building Instructions](https://github.com/beyondsociety/ibox/wiki) on the wiki homepage for further instructions on how to build Ibox.**
 
