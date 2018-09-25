@@ -1,3 +1,4 @@
-## **How to setup a Windows Subsytem for Linux Host**
-
-This is a work in progress
+## **How to setup Windows Subsystem for Linux** 
+* In order to use Windows Subsystem for Linux, you need to have Windows 10 installed. Unfortunately, older versions of Windows don't support WSL, which means you will have to update to Windows 10 to use it. If you don't want to use Windows 10, there are other options for setting up a Linux build environment for Ibox.
+* There are multiple steps on how to setup WSL on Windows 10, so instead of listing them step-by-step, I will instead point you to the Microsoft web page that shows you how to setup [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
+* Once you have installed and setup WSL, the next step in the build environment is to checkout the Ibox repository and then build the tools needed to create Ibox from source.
