@@ -1,3 +1,3 @@
-## **How to setup a Cygwin Host**
+## **How to setup a Cygwin Host - DEPRECIATED**
 
-This is a Work in Progress
+Cygwin used to be the default environment to run Linux programs on Windows for Operating System Development, but has now been replaced with Windows Subsystem for Linux (WSL) as it is easier to setup and use. If you still want to use Cygwin for OSDEV, you can but it has its limitations. You can find more info on Cygwin at http://www.cygwin.com/ or by doing a quick search for **using Cygwin for OSDEV** which will take you to the OSDEV Wiki, https://wiki.osdev.org/Cygwin.
