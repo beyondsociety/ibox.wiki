@@ -12,6 +12,11 @@ Change directories to ``ibox/tools/vagrant/`` and type ``sh ./setup.sh``. This w
 
 The last thing we need to do is to see if our cross-compiler works. In order to do this, we just need to type ``i686-elf-gcc -v`` and ``i686-elf-ld -v`` in a bash terminal. At first you will probably get an error about not finding the compiler and linker. All you have to do is type ``export PATH="$PREFIX/bin:$PATH"`` in the terminal. If you want to make it permanent, just add this to your ``.profile`` and your good to go. **PREFIX** is where we installed the cross-compiler to, in other words **/usr/local/cross**.
 
+**Running Vagrant on WSL**
+You should be able to run Vagrant on Windows Subsystem for Linux as there is documentation for it, but not sure how well it is supported. I tried to get Vagrant to run on WSL/WSL2 but ran into issues and not sure if it is a compatibility issue between Vagrant and VirtualBox, an issue with hyper-virtualization that I was testing on Win 10, or how WSL/WSL2 works internally. 
+
+Trying to run a virtual Linux environment inside another virtual like Linux environment seems counterintuitive and isnt worth the effort in my opinion to make it work. The whole purpose of Windows Subsystem for Linux on Windows is to eliminate other tools like Vagrant and Docker. If you need access to other Linux distro in Windows, WSL has other flavors to choose from while runing mac can be done from a native build of Vagrant through the command prompt, powershell or git on bash.
+
 **See [Building Instructions](https://github.com/beyondsociety/ibox/wiki) on the wiki homepage for further instructions on how to build Ibox.**
 
 ## **End Goal**
