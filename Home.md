@@ -12,8 +12,8 @@ To Build Ibox, you will need a Linux environment. This means either a Linux dist
 Ibox is built using the Meson build system, requires an assembler and either a gcc cross-compiler or clang/llvm to compile. We also need a Linux environment to build in and may have to add permissions to your system to get it to work, on some Linux systems you will have to sudo which is bad. 
 
 - First, you will need to clone the repository with **`git clone`** or download / fork from the repository in the top right corner. This step is unnecessary if you already did this when setting up a build environment. Git clone requires git to be installed if you want to use it.  
-- Then you will need to **cd** into the directory where you stored the repository. 
-- Before we can build using **Meson**, we need to make sure the build tools have been created, otherwise the build script will fail. This entails setting up our own cross-compiler and the necessary tools for building Ibox. To build the cross-compiler, we need to **cd** into the **tools/scripts** directory and then type **`sh ./cross-compiler.sh`** in the terminal and it will build the cross-compiler. Once it is done building, we need to make sure the tools work and then **cd ..** back to the main directory.
-- In the main directory of the terminal, type **sh ./build.sh** to run the build script. 
+- Then you will need to **`cd`** into the directory where you stored the repository. 
+- Before we can build using Meson, we need to make sure the build tools have been created, otherwise the build script will fail. This entails setting up our own cross-compiler and the necessary tools for building Ibox. To build the cross-compiler, we need to **`cd`** into the **tools/scripts** directory and then type **`sh ./cross-compiler.sh`** in the terminal and it will build the cross-compiler. Once it is done building, we need to make sure the tools work and then **cd ..** back to the main directory.
+- In the main directory of the terminal, type **`sh ./build.sh`** to run the build script. 
 
 
