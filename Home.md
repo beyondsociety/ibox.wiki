@@ -1,6 +1,6 @@
 ## **Building Ibox Operating System**
 
-To Build Ibox, you will need a Linux environment. This means either a Linux distro, a Virtual Machine running Linux, a Vagrant or Docker host, a Windows Subsystem for Linux or Cygwin on Windows. Setting up a build environment is not needed if you are using a Linux distro or a Virtual Machine runing Linux. 
+To Build Ibox, you will need a Linux environment. This means either a Linux distro, a Virtual Machine running Linux, a Vagrant or Docker host, a Windows Subsystem for Linux (WSL) or Cygwin/MinGW on Windows. Setting up a build environment is not needed if you are using a Linux distro or a Virtual Machine runing Linux. 
 
 * To setup a Vagrant Host, see [Setting up Vagrant](https://github.com/beyondsociety/ibox/wiki/Vagrant/)
 * To setup a Docker Host, see [Setting up Docker](https://github.com/beyondsociety/ibox/wiki/Docker/)
