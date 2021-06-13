@@ -4,8 +4,8 @@ To Build Ibox, you will need a Linux environment. This means either a Linux dist
 
 * To setup a Vagrant Host, see [Setting up Vagrant](https://github.com/beyondsociety/ibox/wiki/Vagrant/)
 * To setup a Docker Host, see [Setting up Docker](https://github.com/beyondsociety/ibox/wiki/Docker/)
-* To setup  Windows Subsystem for Linux, see [Setting up WSL](https://github.com/beyondsociety/ibox/wiki/Wsl/)
-* To Setup Cygwin, see [Setting up Cygwin](https://github.com/beyondsociety/ibox/wiki/Cygwin/)
+* To setup  Windows Subsystem for Linux (WSL), see [Setting up WSL](https://github.com/beyondsociety/ibox/wiki/Wsl/)
+* To Setup Cygwin/MinGW, see [Setting up Cygwin](https://github.com/beyondsociety/ibox/wiki/Cygwin/)
 
 ## **Build Instructions**
 
