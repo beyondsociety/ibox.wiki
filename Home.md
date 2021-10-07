@@ -1,15 +1,15 @@
 ## **Building Ibox Operating System**
 
-To Build Ibox, you will need a Linux environment. This means either a Linux distro, a Virtual Machine running Linux, a Vagrant or Docker host, a Windows Subsystem for Linux (WSL) or Cygwin/MinGW on Windows. Setting up a build environment is not needed if you are using a Linux distro or a Virtual Machine runing Linux. 
+To Build Ibox, you will need a Linux environment. This means either a Linux distro, a Virtual Machine running Linux, a Vagrant or Docker host, Windows Subsystem for Linux (WSL) or Cygwin/MinGW on Windows. Setting up a build environment is not needed if you are using a Linux distro or a Virtual Machine runing Linux. 
 
 * To setup a Vagrant Host, see [Setting up Vagrant](https://github.com/beyondsociety/ibox/wiki/Vagrant/)
 * To setup a Docker Host, see [Setting up Docker](https://github.com/beyondsociety/ibox/wiki/Docker/)
-* To setup  Windows Subsystem for Linux (WSL), see [Setting up WSL](https://github.com/beyondsociety/ibox/wiki/Wsl/)
+* To setup Windows Subsystem for Linux (WSL), see [Setting up WSL](https://github.com/beyondsociety/ibox/wiki/Wsl/)
 * To Setup Cygwin/MinGW, see [Setting up Cygwin](https://github.com/beyondsociety/ibox/wiki/Cygwin/)
 
 ## **Build Instructions**
 
-Ibox is built using the Meson build system, requires an assembler and either a gcc cross-compiler or clang/llvm to compile. We also need a Linux environment to build in and may have to add permissions to your system to get it to work, on some Linux systems you will have to sudo which is bad. 
+Ibox is built using the Meson build system, it requires an assembler (nasm) and either a gcc cross-compiler or clang/llvm to compile. You will also need a Linux environment to build in and may have to add permissions to your system to get it to work, on some Linux systems you will have to sudo which is bad. 
 
 - First, you will need to clone the repository with **`git clone`** or download / fork from the repository in the top right corner. This step is unnecessary if you already did this when setting up a build environment. Git clone requires git to be installed if you want to use it.  
 - Then you will need to **`cd`** into the directory where you stored the repository. 
