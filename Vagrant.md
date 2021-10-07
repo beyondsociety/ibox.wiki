@@ -10,7 +10,7 @@ Vagrant boxes require a provider (VM) to run, the easiest to use is VirtualBox b
 
 ### **Running Vagrant on WSL**
 
-While Vagrant will run on Windows Subsystem for Linux, its not worth the effort in my opinion as it takes a lot of work to get it to run. Also, trying to run a virtual Linux environment inside another virtual like Linux environment seems counter-intuitive. The whole purpose of Windows Subsystem for Linux on Windows is to eliminate other tools like Vagrant and Docker. If you need access to other Linux distros in Windows, WSL has other flavors to choose from while runing Mac can be done from a native build of Vagrant through the command prompt, Windows powershell or git on bash.  
+While Vagrant will run on Windows Subsystem for Linux (WSL), its not worth the effort in my opinion as it takes a lot of work to get it to run. Also, trying to run a virtual Linux environment inside another virtual like Linux environment seems counter-intuitive. The whole purpose of Windows Subsystem for Linux (WSL) on Windows is to eliminate other tools like Vagrant and Docker. If you need access to other Linux distros in Windows, WSL has other flavors to choose from while runing Mac can be done from a native build of Vagrant through the command prompt, Windows powershell or git on bash.  
 
 If you want to try and run vagrant in WSL, there are a number of things that you must be aware of in order to get it to work. Vagrant has documentation to help with this, you can find it at [Vagrant/WSL](https://www.vagrantup.com/docs/other/wsl). Version 2.2.10 has a socket issue with the port forwarding of the VM and so you must use version 2.2.9 for Vagrant to work in WSL. Vagrant will run just fine in WSL without installing Vagrant in Windows but you won't have access to Vagrant outside of WSL which means it won't work in Windows powershell, the command prompt, or git on bash. If you want access to Vagrant outside of WSL, you must install the same version as in WSL or it will error out. 
 
@@ -23,5 +23,5 @@ The last thing we need to do is to see if our cross-compiler works. In order to 
 **See [Building Instructions](https://github.com/beyondsociety/ibox/wiki) on the wiki homepage for further instructions on how to build Ibox.**
 
 ### **End Goal**
-Eventually will want to setup a Vagrant box that will streamline these instructions and make it easier to build and use a Vagrant box for building Ibox. 
+Eventually I want to setup a Vagrant box that will streamline these instructions and make it easier to build and use a Vagrant box for building Ibox. 
 
