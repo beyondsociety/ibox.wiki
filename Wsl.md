@@ -1,6 +1,11 @@
-## **How to setup Windows Subsystem for Linux** 
+## **How to setup Windows Subsystem for Linux (WSL)** 
 In order to use Windows Subsystem for Linux, you will need to have Windows 10 installed. Unfortunately, older versions of Windows don't support WSL, which means you will have to update to Windows 10 to use it. If you don't want to use Windows 10, then there are other options for setting up a Linux build environment for Ibox.
 
 There are multiple steps on how to setup WSL on Windows 10, so instead of listing them step-by-step, I will instead point you to the Microsoft web page that shows you how to setup [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Once you have installed and setup WSL, the next step in the build environment is to checkout the repository and then build the tools needed to create Ibox from source. 
 
 If you want to run Ibox in WSL, you will need to either install a X Window Manager like **Xming** or you will need to pass **``-curses``** or **``-nographic``** to your emulator of choosing to get around the **Could not initialize SDL(No available video device)** error. The X Window Manager program must be running in Windows before you run the build script, otherwise it will fail. You will also need to setup the virtual display in WSL by typing **``export DISPLAY=:0``** on the command line.  
+
+## **Update for Windows Subsystem for Linux (WSL) on Windows 11**
+If you do not have WSL installed on Windows 11, you can install WSL by running ``wsl --install -d Ubuntu`` from a terminal with admin privileges **(command prompt or Windows Power Shell)**. In order to install WSL on Windows 11, you may need to reboot your computer several times: once to apply Windows system updates **(enabling WSL)** and then to install WSL in the terminal. Once WSL is installed, it will ask for you to enter a username and password. 
+
+To get the most recent version of WSL that includes WSLg **(graphical X server for WSL)**, run ``wsl --update`` from the terminal with admin privileges. WSLg is only compatible with WSL version 2 and will not work if WSL is configured in WSL 1 mode. To see what version you are using, you can run ``wsl --list -v``. If it shows you are running in WSL 1 mode, you can then run ``wsl --set-version _distro_name_ 2`` to set WSL to version 2 **(this requires running from a terminal with admin privileges)**. 
