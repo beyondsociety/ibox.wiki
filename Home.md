@@ -13,12 +13,9 @@ Ibox is built using the Meson build system, it requires an assembler **(nasm)** 
 
 - First, you will need to clone the repository with **`git clone`** or download / fork from the repository in the top right corner. This step is unnecessary if you already did this when setting up a build environment. Git clone requires git to be installed if you want to use it.  
 - Then, you will need to **`cd`** into the directory where you stored the repository. 
-- Before we can build using Meson, we need to make sure the build tools have been created, otherwise the build script will fail. This entails setting up our own cross-compiler and the necessary tools for building Ibox. To build the cross-compiler, we need to **`cd`** into the **tools/scripts** directory and then type **`sh ./cross-compiler.sh`** in the terminal and it will build the cross-compiler. Once it is done building, we need to make sure the tools work and then **cd ..** back to the main directory.
-- In the main directory of the terminal, type **`sh ./build.sh`** to run the build script. 
+- Before we can build using Meson, we need to make sure the build tools have been created, otherwise the build script will fail. This entails setting up our own cross-compiler and the necessary tools for building Ibox. To build the cross-compiler, we need to **`cd`** into the **tools/scripts** directory and then type **`./cross-compiler.sh`** in the terminal and it will build the cross-compiler. Once it is done building, we need to make sure the tools work and then **cd ..** back to the main directory.
 
-### Update 
-The steps above are no longer needed since we have the build script. Instead, just clone the ibox repository and type **`sh ./build.sh`** to run
-the build script from the directory. If the script doesn't work, you may first need to type **`chmod u+x build.sh`** and then you should be able to run the script. You will then be provided with a menu like shown below: 
+- In the main directory of the terminal, type **`R./build.sh`** to run the build script. If the script doesn't work, you may first need to type **`chmod u+x build.sh`** and then you should be able to run the script. You will then be provided with a menu like shown below: 
 
 ```
 Build options for Ibox
